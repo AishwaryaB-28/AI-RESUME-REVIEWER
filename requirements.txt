@@ -1,10 +1,4 @@
-<<<<<<< HEAD
 streamlit
 PyPDF2
 openai
-=======
-streamlit
-PyPDF2
-openai
->>>>>>> 9d8b367dce9b20a9583d7b23bb18ef61d3e50044
 python-dotenv
